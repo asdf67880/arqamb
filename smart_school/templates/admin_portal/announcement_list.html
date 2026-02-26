@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h3>Announcements</h3><a class="btn btn-success mb-2" href="{% url 'announcement_create' %}">New</a><ul class="list-group">{% for a in announcements %}<li class="list-group-item"><strong>{{ a.title }}</strong><br>{{ a.message }}<br><small>{{ a.created_at }}</small></li>{% endfor %}</ul>{% endblock %}

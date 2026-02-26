@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h3>Fee Management</h3><table class="table"><tr><th>Student</th><th>Status</th><th></th></tr>{% for s in students %}<tr><td>{{ s.name }}</td><td>{{ s.fee_status }}</td><td><a href="{% url 'toggle_fee_status' s.id %}" class="btn btn-sm btn-secondary">Toggle</a></td></tr>{% endfor %}</table>{% endblock %}

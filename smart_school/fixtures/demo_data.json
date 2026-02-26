@@ -1,0 +1,23 @@
+[
+  {"model": "core.teacher", "pk": 1, "fields": {"name": "Ayesha Khan", "subject": "Mathematics"}},
+  {"model": "core.class", "pk": 1, "fields": {"name": "Class 10A", "assigned_teacher": 1}},
+  {
+    "model": "core.student",
+    "pk": 1,
+    "fields": {
+      "name": "Ali Raza",
+      "roll_no": "10A-001",
+      "class_name": 1,
+      "parent_contact": "03001234567",
+      "fee_status": "Paid",
+      "attendance_percentage": 90.0,
+      "image": "students/default.jpg",
+      "face_encoding": null
+    }
+  },
+  {"model": "core.schedule", "pk": 1, "fields": {"class_name": 1, "subject": "Mathematics", "day": "Monday", "time": "09:00:00"}},
+  {"model": "core.attendance", "pk": 1, "fields": {"student": 1, "date": "2026-02-20", "status": "Present"}},
+  {"model": "core.marks", "pk": 1, "fields": {"student": 1, "subject": "Mathematics", "marks": 84.0, "exam_type": "Midterm"}},
+  {"model": "core.prediction", "pk": 1, "fields": {"student": 1, "predicted_score": 81.5, "at_risk": false, "generated_date": "2026-02-22"}},
+  {"model": "core.announcement", "pk": 1, "fields": {"title": "Session Start", "message": "Classes begin Monday.", "created_at": "2026-02-21T08:00:00Z"}}
+]
