@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h3>Assigned Schedules</h3><table class="table"><tr><th>Class</th><th>Subject</th><th>Day</th><th>Time</th></tr>{% for s in schedules %}<tr><td>{{ s.class_name }}</td><td>{{ s.subject }}</td><td>{{ s.day }}</td><td>{{ s.time }}</td></tr>{% endfor %}</table>{% endblock %}
